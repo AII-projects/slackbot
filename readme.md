@@ -4,6 +4,12 @@ This project is an intelligent Slack bot that answers Python-related questions. 
 
 ---
 
+## Video demo
+
+[Download the 25-second Slack Python Q&A Bot demo](Slack-Python-QA-Bot-Demo.mp4). The scripted demo follows a Python question from a Slack mention to the reply in the original thread.
+
+Music by [Sascha Ende](https://ende.app/) from *Happy Beats / Business Moves Vol. 9*, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The excerpt was trimmed and faded.
+
 ## Architecture
 
 The application is designed with a decoupled architecture to separate the fast-responding web server from the slower, resource-intensive AI processing tasks. This is achieved using a message queue (RabbitMQ) and background workers (Celery).
